@@ -1,0 +1,8 @@
+<svg width="200" height="200" viewBox="0 0 200 200" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Sécurité et conformité</title>
+<rect width="200" height="200" rx="16" fill="#1DB954" opacity="0.12"/>
+<path d="M100 28 L152 46 L152 96 Q152 142 100 162 Q48 142 48 96 L48 46 Z" fill="#1DB954"/>
+<rect x="82" y="96" width="36" height="28" rx="5" fill="#0a5e28"/>
+<path d="M87 96 L87 84 Q100 70 113 84 L113 96" fill="none" stroke="#0a5e28" stroke-width="4" stroke-linecap="round"/>
+<path d="M88 112 L95 119 L115 99" fill="none" stroke="white" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

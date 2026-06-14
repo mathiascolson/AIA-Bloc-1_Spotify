@@ -1,0 +1,15 @@
+<svg width="200" height="200" viewBox="0 0 200 200" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Transparence</title>
+<rect width="200" height="200" rx="16" fill="#1DB954" opacity="0.12"/>
+<ellipse cx="100" cy="100" rx="44" ry="28" fill="none" stroke="#1DB954" stroke-width="3"/>
+<circle cx="100" cy="100" r="16" fill="#1DB954"/>
+<circle cx="100" cy="100" r="7" fill="#0a5e28"/>
+<line x1="100" y1="62" x2="100" y2="53" stroke="#1DB954" stroke-width="3" stroke-linecap="round"/>
+<line x1="100" y1="138" x2="100" y2="147" stroke="#1DB954" stroke-width="3" stroke-linecap="round"/>
+<line x1="62" y1="100" x2="53" y2="100" stroke="#1DB954" stroke-width="3" stroke-linecap="round"/>
+<line x1="138" y1="100" x2="147" y2="100" stroke="#1DB954" stroke-width="3" stroke-linecap="round"/>
+<line x1="70" y1="72" x2="64" y2="66" stroke="#1DB954" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="130" y1="72" x2="136" y2="66" stroke="#1DB954" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="70" y1="128" x2="64" y2="134" stroke="#1DB954" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="130" y1="128" x2="136" y2="134" stroke="#1DB954" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

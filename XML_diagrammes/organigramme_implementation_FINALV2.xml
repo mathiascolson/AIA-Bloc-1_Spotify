@@ -1,0 +1,120 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Spotify Governance Final" id="0">
+    <mxGraphModel dx="1414" dy="725" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=22;fontStyle=1;align=center;strokeColor=none;fillColor=none;" value="Modèle d’implémentation — Gouvernance des données Spotify" vertex="1">
+          <mxGeometry height="40" width="950" x="100" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="bg1" parent="1" style="rounded=1;fillColor=#D9EAD3;strokeColor=#B6D7A8;opacity=85;" value="" vertex="1">
+          <mxGeometry height="120" width="980" x="90" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="label1" parent="1" style="text;html=1;fontSize=16;fontStyle=1;strokeColor=none;fillColor=none;fontColor=#274E13;" value="Niveau stratégique" vertex="1">
+          <mxGeometry height="25" width="250" x="120" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="cdo" parent="1" style="rounded=1;fillColor=#1ED760;strokeColor=#0B5D1E;fontStyle=1;fontSize=13;" value="Chief Data Officer&#xa;(CDO)" vertex="1">
+          <mxGeometry height="50" width="220" x="140" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="dpo" parent="1" style="rounded=1;fillColor=#B6D7A8;strokeColor=#38761D;fontStyle=1;fontSize=13;" value="Data Protection Officer&#xa;(DPO)" vertex="1">
+          <mxGeometry height="50" width="220" x="460" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="committee" parent="1" style="rounded=1;fillColor=#B6D7A8;strokeColor=#38761D;fontStyle=1;fontSize=13;" value="Data Governance&#xa;Committee" vertex="1">
+          <mxGeometry height="50" width="240" x="780" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="cdo" style="endArrow=none;dashed=1;strokeWidth=2;strokeColor=#6AA84F;" target="dpo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="dpo" style="endArrow=none;dashed=1;strokeWidth=2;strokeColor=#6AA84F;" target="committee">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bg2" parent="1" style="rounded=1;fillColor=#E2F0D9;strokeColor=#B6D7A8;opacity=85;" value="" vertex="1">
+          <mxGeometry height="120" width="980" x="90" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="label2" parent="1" style="text;html=1;fontSize=16;fontStyle=1;strokeColor=none;fillColor=none;fontColor=#274E13;" value="Coordination transverse et régionale" vertex="1">
+          <mxGeometry height="25" width="450" x="120" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="regional" parent="1" style="rounded=1;fillColor=#93C47D;strokeColor=#38761D;fontStyle=1;fontSize=12;" value="Regional Governance&#xa;Relays" vertex="1">
+          <mxGeometry height="45" width="220" x="140" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="legal" parent="1" style="rounded=1;fillColor=#93C47D;strokeColor=#38761D;fontStyle=1;fontSize=12;" value="Legal &amp; Compliance&#xa;Teams" vertex="1">
+          <mxGeometry height="45" width="220" x="460" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="security" parent="1" style="rounded=1;fillColor=#93C47D;strokeColor=#38761D;fontStyle=1;fontSize=12;" value="Security Office" vertex="1">
+          <mxGeometry height="45" width="220" x="780" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="regional" style="endArrow=none;dashed=1;strokeWidth=2;strokeColor=#6AA84F;" target="legal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="legal" style="endArrow=none;dashed=1;strokeWidth=2;strokeColor=#6AA84F;" target="security">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bg3" parent="1" style="rounded=1;fillColor=#DDEBF7;strokeColor=#9FC5E8;opacity=85;" value="" vertex="1">
+          <mxGeometry height="140" width="980" x="90" y="359" as="geometry" />
+        </mxCell>
+        <mxCell id="label3" parent="1" style="text;html=1;fontSize=16;fontStyle=1;strokeColor=none;fillColor=none;fontColor=#1C4587;" value="Exécution opérationnelle" vertex="1">
+          <mxGeometry height="25" width="320" x="130" y="374" as="geometry" />
+        </mxCell>
+        <mxCell id="owners" parent="1" style="rounded=1;fillColor=#3D6D99;strokeColor=#6FA8DC;fontStyle=1;fontSize=12;fontColor=#FFFFFF;" value="Data Owners" vertex="1">
+          <mxGeometry height="45" width="180" x="120" y="429" as="geometry" />
+        </mxCell>
+        <mxCell id="stewards" parent="1" style="rounded=1;fillColor=#3D6D99;strokeColor=#6FA8DC;fontStyle=1;fontSize=12;fontColor=#FFFFFF;" value="Data Stewards" vertex="1">
+          <mxGeometry height="45" width="180" x="340" y="429" as="geometry" />
+        </mxCell>
+        <mxCell id="business" parent="1" style="rounded=1;fillColor=#3D6D99;strokeColor=#6FA8DC;fontStyle=1;fontSize=12;fontColor=#FFFFFF;" value="Business Domain&#xa;Leads" vertex="1">
+          <mxGeometry height="45" width="180" x="560" y="429" as="geometry" />
+        </mxCell>
+        <mxCell id="analytics" parent="1" style="rounded=1;fillColor=#3D6D99;strokeColor=#6FA8DC;fontStyle=1;fontSize=12;fontColor=#FFFFFF;" value="Data / Analytics /&#xa;ML Teams" vertex="1">
+          <mxGeometry height="45" width="220" x="780" y="429" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="cdo" style="endArrow=block;strokeWidth=2;strokeColor=#666666;" target="regional">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="dpo" style="endArrow=block;strokeWidth=2;strokeColor=#666666;" target="legal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="committee" style="endArrow=block;strokeWidth=2;strokeColor=#666666;" target="security">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="900" y="240" />
+              <mxPoint x="890" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="regional" style="endArrow=block;strokeWidth=2;strokeColor=#666666;" target="owners">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="370" />
+              <mxPoint x="210" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="legal" style="endArrow=block;strokeWidth=2;strokeColor=#666666;" target="stewards">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="570" y="390" />
+              <mxPoint x="430" y="390" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="security" style="endArrow=block;strokeWidth=2;strokeColor=#666666;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="890" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="owners" style="endArrow=block;dashed=1;strokeWidth=2;strokeColor=#666666;" target="stewards">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="stewards" style="endArrow=none;strokeWidth=2;strokeColor=#6FA8DC;" target="business">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="business" style="endArrow=none;strokeWidth=2;strokeColor=#6FA8DC;" target="analytics">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F5F5;strokeColor=#CCCCCC;fontSize=11;" value="Pointillé vert : coordination transverse&#xa;Flèche pointillée : relation fonctionnelle&#xa;Trait bleu : collaboration opérationnelle&#xa;Flèche pleine : pilotage / déclinaison des standards" vertex="1">
+          <mxGeometry height="90" width="450" x="90" y="520" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

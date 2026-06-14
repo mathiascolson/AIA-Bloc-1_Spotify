@@ -1,0 +1,7 @@
+<svg width="200" height="200" viewBox="0 0 200 200" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Qualité</title>
+<rect width="200" height="200" rx="16" fill="#1DB954" opacity="0.12"/>
+<polygon points="100,28 140,55 140,108 100,135 60,108 60,55" fill="#1DB954"/>
+<polygon points="100,44 130,64 130,100 100,120 70,100 70,64" fill="#0f7a36"/>
+<path d="M100 58 L106 76 L126 76 L110 88 L116 106 L100 94 L84 106 L90 88 L74 76 L94 76 Z" fill="white"/>
+</svg>
